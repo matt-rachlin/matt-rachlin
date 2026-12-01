@@ -7,7 +7,7 @@ Building agentic AI systems, eval infrastructure, computer-vision pipelines, and
 
 Most of my work centers on multi-agent orchestration, observability and evaluation for LLM systems, and the tooling around them — Python and Rust mostly, with PostgreSQL/pgvector or DuckDB for state and a strong bias toward local-first, daemon-shaped architectures.
 
-Before software I spent about five years as a manufacturing engineer in medical devices. It shows in how I work: written specifications, decisions with reasons attached, and tests before claims. I build under the name [llabori](https://github.com/llabori-co).
+Before software I spent about seven years as a manufacturing engineer in medical devices. It shows in how I work: written specifications, decisions with reasons attached, and tests before claims.
 
 ## AI systems
 
