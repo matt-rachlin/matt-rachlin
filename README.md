@@ -29,6 +29,7 @@ Before software I spent about seven years as a manufacturing engineer in medical
 
 | Repository | What it is |
 |---|---|
+| [hardware](https://github.com/matt-rachlin/hardware) | Boards, firmware and tooling: a distributed AVR and FPGA control platform, a home-made PCB flow in KiCad, and a board project skeleton. |
 | [chipsim](https://github.com/matt-rachlin/chipsim) | Rust `no_std` drivers for the ENC28J60 Ethernet controller and the DS3231 clock, each tested against a register-level simulator written from the datasheet. Simulator-only; not tested on hardware. |
 | [qms-as-code](https://github.com/matt-rachlin/qms-as-code) | Medical-device design controls as code: requirements, hazards, risk controls and tests as YAML in git, with a CLI that fails CI when traceability breaks. A fictional example; not regulatory advice. |
 | [procval](https://github.com/matt-rachlin/procval) | The statistics behind manufacturing process validation: capability indices, control charts with run rules, gauge R&R, acceptance sampling and validation reports. Checked against closed forms and independent implementations; a method that could not be verified is withheld, and the README says so. Not regulatory advice. |
